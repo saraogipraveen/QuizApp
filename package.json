@@ -30,5 +30,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "http-proxy-middleware": "2.0.12"
+  },
+  "resolutions": {
+    "http-proxy-middleware": "2.0.12"
   }
 }
